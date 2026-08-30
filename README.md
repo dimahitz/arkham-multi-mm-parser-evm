@@ -99,6 +99,10 @@ The generated `arkham_output/` directory is ignored as well because exports may 
 - Classification is label- and keyword-based and may produce incomplete or incorrect categories.
 - Output should be independently verified before it is used for research, compliance, or financial decisions.
 
+### License
+
+This project is available under the [MIT License](LICENSE).
+
 ---
 
 ## Русский
@@ -194,3 +198,7 @@ combined_tokens_evm.csv
 - Скрипт зависит от формата веб-запросов Arkham, который может измениться без предупреждения.
 - Классификация основана на метках и ключевых словах, поэтому категории могут быть неполными или ошибочными.
 - Перед использованием результатов в исследованиях, комплаенсе или финансовых решениях проверяйте их независимо.
+
+### Лицензия
+
+Проект распространяется по условиям [лицензии MIT](LICENSE).
