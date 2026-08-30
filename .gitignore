@@ -1,0 +1,19 @@
+# Captured requests may contain session cookies or authorization headers.
+curl_files/
+
+# Generated research output.
+arkham_output/
+
+# Local archives and environment files.
+*.zip
+.env
+.env.*
+.venv/
+venv/
+
+# Python cache and tooling output.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
